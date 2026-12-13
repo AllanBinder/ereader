@@ -3,6 +3,7 @@
 #include <HTTPClient.h>
 #include <LittleFS.h>
 #include <Preferences.h>
+#include <WiFi.h>
 #include <WiFiClientSecure.h>
 #include <esp_task_wdt.h>
 
